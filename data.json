@@ -1,0 +1,7 @@
+[
+  {"first_name": "John", "last_name": "Doe", "company": "ABC Inc.", "address": "123 Main St", "email": "john@example.com"},
+  {"first_name": "Jane", "last_name": "Smith", "company": "XYZ Corp", "address": "456 Oak Ave", "email": "jane@example.com"},
+  {"first_name": "Michael", "last_name": "Brown", "company": "Tech Ltd", "address": "789 Pine Rd", "email": "mike@example.com"},
+  {"first_name": "Emily", "last_name": "Davis", "company": "Soft Co", "address": "101 Maple Dr", "email": "emily@example.com"},
+  {"first_name": "Chris", "last_name": "Wilson", "company": "Web Dev", "address": "202 Birch Ln", "email": "chris@example.com"}
+]
